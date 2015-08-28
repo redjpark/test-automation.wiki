@@ -1,3 +1,9 @@
+# What is Test Automation?
+* Web UI Test Automation
+
+# What is it for?
+What's the problem we are trying to solve with Test Automation?
+
 ## There are many Web Test Automation Tools
 * http://www.softwareqatest.com/qatweb1.html
 
@@ -26,3 +32,7 @@
 ## Test Automation is NOT
 * cost cutting
 * 
+
+# How Much
+## When do you know you have enough?
+# How
